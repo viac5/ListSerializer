@@ -1,0 +1,30 @@
+# Build artifacts
+build/
+bin/
+obj/
+out/
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+*.dll
+*.lib
+*.so
+*.a
+*.out
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.sln
+*.vcxproj.filters
+Debug/
+Release/
+x64/
